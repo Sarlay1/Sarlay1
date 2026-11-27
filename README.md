@@ -1,41 +1,38 @@
 # Hi, I'm Dat 👋
 
-Information Technology Student at **Posts and Telecommunications Institute of Technology (PTIT)**, Vietnam (2024 - 2029). Passionate about building scalable web applications with Java & Spring Boot and actively exploring DevOps practices.
+I'm an Information Technology student at **Posts and Telecommunications Institute of Technology (PTIT)** in Vietnam (2024–2029). I enjoy building web applications and am especially interested in Java backend development and DevOps.
 
----
+### 🚀 About Me
+- ☕ Focused on Java, Spring Boot, REST APIs, and backend development
+- 🎨 Building frontend interfaces with React, JavaScript, and CSS
+- 🗄️ Working with MySQL, PostgreSQL, and Spring Data JPA
+- 🐳 Learning Docker, Linux, and CI/CD
+- 🎯 Looking for an internship or junior role where I can learn and contribute
 
-### 🚀 What I'm Up To
-- 🎓 **Education:** IT Student at PTIT (Class of 2024 - 2029)
-- ☕ **Backend Focus:** Java, Spring Boot, RESTful APIs, Microservices architecture
-- 🎨 **Frontend Skills:** Web development with React, TypeScript & Tailwind / CSS
-- 🗄️ **Database:** MySQL, PostgreSQL, Spring Data JPA
-- 🐧 **DevOps & Tools:** Linux, Git/GitHub, Docker, CI/CD fundamentals
-- 🎯 **Goal:** Seeking an Internship / Junior Java Backend Developer position to contribute to real-world projects and grow.
+### 🛠️ Tech Stack
 
----
-
-### 🛠️ Tech Stack & Tools
+**Backend:** Java, Spring Boot, Spring Security, Spring Data JPA  
+**Frontend:** React, JavaScript, HTML, CSS  
+**Database:** MySQL, PostgreSQL  
+**Tools:** Git, GitHub, Docker, Linux
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,html,css,mysql,postgres,git,github,linux,docker" alt="My Skills" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=java,spring,js,react,html,css,mysql,postgres,git,github,linux,docker" alt="Tech stack" />
 </p>
 
----
+### 💻 Current Project
 
-### 💻 Highlight Project
+#### 🛒 Lumi Beauty — E-commerce Website
+A full-stack cosmetics store that I'm currently developing.
 
-#### 🛒 **E-Commerce Web Application**
-A full-stack e-commerce platform built with modern client-server architecture, providing robust security, product management, and a seamless shopping experience.
+- Product catalog with search and category filters
+- Customer registration, login, shopping cart, checkout, and order history
+- JWT authentication with role-based access for customers and administrators
+- Admin tools for managing products, orders, and homepage banners
+- Image uploads with local storage and optional Cloudinary support
+- **Tech:** Java 21, Spring Boot, Spring Security, React, Vite, MySQL, Docker Compose
 
-- **Security & Auth:** JWT authentication & Role-Based Access Control (RBAC).
-- **Product & Order:** Catalog search, category filtering, cart management, inventory tracking, and order handling.
-- **Admin Panel:** Complete dashboard to manage products, categories, and orders.
-- **Architecture:** Clean architecture principles with RESTful API design.
-- **Tech Stack:** Java, Spring Boot, Spring Security, Spring Data JPA, React, Vite, MySQL, H2, JWT.
-
----
+[View the project on GitHub](https://github.com/Sarlay1/ptit_cntt_ecommerce-website)
 
 ### 📊 GitHub Stats
 
@@ -44,15 +41,11 @@ A full-stack e-commerce platform built with modern client-server architecture, p
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sarlay1&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </p>
 
----
+### 📫 Connect
 
-### 📫 Connect With Me
-
-- ✉️ **Email:** [dat.70.k3@gmail.com](mailto:dat.70.k3@gmail.com)
-- 🐙 **GitHub:** [@Sarlay1](https://github.com/Sarlay1)
-
----
+- ✉️ [dat.70.k3@gmail.com](mailto:dat.70.k3@gmail.com)
+- 🐙 [GitHub: @Sarlay1](https://github.com/Sarlay1)
 
 <p align="center">
-  <i>💡 Always learning, building, and pushing code forward.</i>
+  <i>Always learning, building, and improving.</i>
 </p>
